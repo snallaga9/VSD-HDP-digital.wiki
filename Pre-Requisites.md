@@ -32,6 +32,10 @@ $ git clone https://github.com/The-OpenROAD-Project/OpenSTA.git
 
 $ cd OpenSTA
 
+$ mkdir build
+
+$ cd build
+
 $ cmake .. 
 
 $ make
