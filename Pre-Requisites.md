@@ -31,7 +31,9 @@ $ git clone https://github.com/The-OpenROAD-Project/OpenSTA.git
 ![pg-3](https://user-images.githubusercontent.com/110479456/218372713-6b00229a-625b-4881-8248-6005fbd92e1a.png)
 
 $ cd OpenSTA
-$ cmake ..
+
+$ cmake .. 
+
 $ make
 
 
