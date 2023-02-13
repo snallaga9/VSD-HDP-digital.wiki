@@ -25,3 +25,13 @@ $ sudo make install
 Useful link: [yosys](https://yosyshq.readthedocs.io/projects/sby/en/latest/install.html#yosys-yosys-smtbmc-and-abc)
 
 
+##  OpenSTA
+### installation:
+$ git clone https://github.com/The-OpenROAD-Project/OpenSTA.git
+![pg-3](https://user-images.githubusercontent.com/110479456/218372713-6b00229a-625b-4881-8248-6005fbd92e1a.png)
+
+$ cd OpenSTA
+$ cmake ..
+$ make
+
+
