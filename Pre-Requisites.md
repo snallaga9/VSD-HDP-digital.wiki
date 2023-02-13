@@ -40,13 +40,20 @@ $ cmake ..
 
 $ make
 
+![pg-4](https://user-images.githubusercontent.com/110479456/218374497-c939c539-95ec-4824-b9ae-6caf896eb399.png)
+
+
 ##  ngspice
 ### installation: 
 $ sudo apt-get install ngspice
+![pg-5](https://user-images.githubusercontent.com/110479456/218374915-0951760f-f909-4112-bf55-e6b00460532b.png)
+
 
 ##  iverilog
 ### installation:
 $ sudo apt-get install iverilog
+![pg-6](https://user-images.githubusercontent.com/110479456/218374944-5399414d-bab0-4734-9166-1237d1030627.png)
+
 
 ##  gtkwave
 ### installation:
