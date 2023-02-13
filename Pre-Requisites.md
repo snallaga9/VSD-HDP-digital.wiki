@@ -1,5 +1,5 @@
 ### TOOL CHECK
-1.   [yosys](https://yosyshq.readthedocs.io/projects/sby/en/latest/install.html#yosys-yosys-smtbmc-and-abc)
+1.   yosys
 1.   OpenSTA
 1.   ngspice
 1.   iverilog
@@ -22,5 +22,6 @@ $ sudo apt-get install build-essential clang bison flex \
 $ make 
 $ sudo make install
 
+Useful link: [yosys](https://yosyshq.readthedocs.io/projects/sby/en/latest/install.html#yosys-yosys-smtbmc-and-abc)
 
 
