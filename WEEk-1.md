@@ -51,6 +51,7 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![show dff_asyncres](https://user-images.githubusercontent.com/110479456/219815236-95f12707-5a94-42a1-ba6d-a18a148ff0cc.png)
 ![dfflibmap](https://user-images.githubusercontent.com/110479456/219815664-cf2ec64a-2014-4bb1-893e-e349967aefc7.png)
 * dff library mapping is done.
+![abc library mapping after dfflibmap](https://user-images.githubusercontent.com/110479456/219815971-2b7d1db2-5ac6-49b4-8c6c-33601cb63bc9.png)
 
 
 ## Day 3
