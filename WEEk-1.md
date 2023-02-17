@@ -45,6 +45,9 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![synth submodule2](https://user-images.githubusercontent.com/110479456/219814474-7d778553-5419-4831-a3a1-d0ce7b88322c.png)
 ![show submodule2](https://user-images.githubusercontent.com/110479456/219814534-1257ef9e-90ef-4a8e-8542-f79b9a9e2baa.png)
 
+### DFF
+![DFF verilog files](https://user-images.githubusercontent.com/110479456/219814777-d1acf881-78fe-44e4-8a20-540f4989693b.png)
+
 
 
 ## Day 3
