@@ -14,3 +14,17 @@
 ![pg-23](https://user-images.githubusercontent.com/110479456/219799796-42d06474-f2b7-42c3-9f1d-ab008852c27f.png)
 ![pg-24 simplified netlist](https://user-images.githubusercontent.com/110479456/219799815-c6e5f5d0-cd86-47e4-88c6-ea30a8cabb20.png)
 ![pg-25 history](https://user-images.githubusercontent.com/110479456/219799830-25c65426-5196-469d-86af-a53acf2019a9.png)
+
+
+## Day 2
+![pg-26 dff yosys lib](https://user-images.githubusercontent.com/110479456/219800184-81b7aaf9-accf-424a-8077-de3f01f90e0b.png)
+
+
+
+## Day 3
+![pg-30 opt_clean -purge](https://user-images.githubusercontent.com/110479456/219800339-9b6328a9-669f-4c25-bf6f-735c360b00c7.png)
+
+
+
+
+
