@@ -1,4 +1,10 @@
-## Day 1
+## Day 1 Labs
+![https:github com kunalg123 sky130RTLDesignAndSynthesisWorkshop](https://user-images.githubusercontent.com/110479456/219801855-099b8587-d1cf-46ae-98cc-872d0521e88d.png)
+### github repo
+https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
+
+![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
+
 ![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
 ![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
