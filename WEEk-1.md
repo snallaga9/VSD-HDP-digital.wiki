@@ -34,6 +34,11 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![Screenshot from 2023-02-17 22-43-45](https://user-images.githubusercontent.com/110479456/219811498-bd34566d-765e-430a-b200-2406825c2422.png)
 ![abc linking design to library](https://user-images.githubusercontent.com/110479456/219811686-a4f053d4-483e-47ab-a557-591ceadc29f0.png)
 ![show multiple modules](https://user-images.githubusercontent.com/110479456/219812138-3dfc5a60-2adb-4104-8f03-a3af5017ac22.png)
+![write_verilog hierarchical](https://user-images.githubusercontent.com/110479456/219812524-ef34f3b0-27ab-41ab-af2a-f36bf49a1a49.png)
+![image](https://user-images.githubusercontent.com/110479456/219812771-142a86b5-2545-43db-b090-3590c3c028dc.png)
+![flattened](https://user-images.githubusercontent.com/110479456/219813000-1d6f377a-a684-448f-9cb1-747a6493b5dc.png)
+![Screenshot from 2023-02-17 22-57-41](https://user-images.githubusercontent.com/110479456/219812911-fbf20618-2888-4e21-adad-38550896003c.png)
+![show after flattening](https://user-images.githubusercontent.com/110479456/219813231-fa5ad274-f699-430f-8107-cc9607ba8cab.png)
 
 
 
