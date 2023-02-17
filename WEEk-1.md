@@ -47,7 +47,10 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 
 ### DFF
 ![DFF verilog files](https://user-images.githubusercontent.com/110479456/219814777-d1acf881-78fe-44e4-8a20-540f4989693b.png)
-
+![synth dff_syncres](https://user-images.githubusercontent.com/110479456/219815131-2139459a-f69f-49cb-b185-39291303cb3e.png)
+![show dff_asyncres](https://user-images.githubusercontent.com/110479456/219815236-95f12707-5a94-42a1-ba6d-a18a148ff0cc.png)
+![dfflibmap](https://user-images.githubusercontent.com/110479456/219815664-cf2ec64a-2014-4bb1-893e-e349967aefc7.png)
+* dff library mapping is done.
 
 
 ## Day 3
