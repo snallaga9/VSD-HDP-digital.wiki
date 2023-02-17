@@ -39,6 +39,11 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![flattened](https://user-images.githubusercontent.com/110479456/219813000-1d6f377a-a684-448f-9cb1-747a6493b5dc.png)
 ![Screenshot from 2023-02-17 22-57-41](https://user-images.githubusercontent.com/110479456/219812911-fbf20618-2888-4e21-adad-38550896003c.png)
 ![show after flattening](https://user-images.githubusercontent.com/110479456/219813231-fa5ad274-f699-430f-8107-cc9607ba8cab.png)
+![synth hier](https://user-images.githubusercontent.com/110479456/219814008-ed089127-aa35-44aa-b2bc-d0f38072ea68.png)
+![synth submodule 1](https://user-images.githubusercontent.com/110479456/219814098-7a92a660-29de-45cc-b015-abc879f521e8.png)
+![show submodule1](https://user-images.githubusercontent.com/110479456/219814314-2eca38b9-3001-4fcf-b2e2-c43da9a13265.png)
+![synth submodule2](https://user-images.githubusercontent.com/110479456/219814474-7d778553-5419-4831-a3a1-d0ce7b88322c.png)
+![show submodule2](https://user-images.githubusercontent.com/110479456/219814534-1257ef9e-90ef-4a8e-8542-f79b9a9e2baa.png)
 
 
 
