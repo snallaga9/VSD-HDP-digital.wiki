@@ -28,13 +28,6 @@
 ![Screenshot from 2023-02-18 18-33-48](https://user-images.githubusercontent.com/110479456/219882552-5a9f3b9e-5324-4fcd-82e5-58e31cc300d9.png)
 
 
-### Labs:
-* path to verilog files
-![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
-
-![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
-![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
-
 ## synthesis
 ### executing steps:
 1. **read_liberty -lib $PATH/*.lib** 
@@ -49,6 +42,14 @@
 //technology mapping using ABC
 5. **show design_name**
 //design_name given in the synthesis run step.3 "synth -top design_name"
+
+
+### Labs:
+* path to verilog files
+![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
+
+![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
+![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
 
 
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
