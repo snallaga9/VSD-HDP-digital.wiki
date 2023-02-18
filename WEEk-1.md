@@ -65,8 +65,11 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![synth for sim](https://user-images.githubusercontent.com/110479456/219818622-a532320c-1fd2-45a7-a63b-c13c3cabf43f.png)
 
 ![netlsist synthesized sim](https://user-images.githubusercontent.com/110479456/219818479-ee49a88d-f409-4e2a-aeb8-d26e8dabd20f.png)
+![Day 4 Lab](https://user-images.githubusercontent.com/110479456/219819322-36936c51-b814-41a2-b2cf-70272e65fbeb.png)
 
 
+## Day 5
+![Day 5 Labs](https://user-images.githubusercontent.com/110479456/219819226-d34e9353-5ac0-4899-8b40-298fbaf58319.png)
 
 
 
