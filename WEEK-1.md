@@ -1,4 +1,3 @@
-## Day 1 Labs
 ### github repo
  https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 ![https:github com kunalg123 sky130RTLDesignAndSynthesisWorkshop](https://user-images.githubusercontent.com/110479456/219801855-099b8587-d1cf-46ae-98cc-872d0521e88d.png)
