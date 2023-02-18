@@ -43,7 +43,7 @@
 5. **show design_name**
 //design_name given in the synthesis run step.3 "synth -top design_name"
 
-
+# Day 1
 ### Labs:
 * path to verilog files
 ![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
