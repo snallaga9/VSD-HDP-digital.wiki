@@ -50,9 +50,6 @@
 ![Screenshot from 2023-02-18 19-12-33](https://user-images.githubusercontent.com/110479456/219883921-4957e7c8-58c9-4a7d-a54a-9fd4cea54765.png)
 
 
-![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
-![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
-
 * yosys - synthesis tool
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
 
