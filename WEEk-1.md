@@ -55,7 +55,10 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 
 
 ## Day 3
+![pg-30 opt_clean -purge](https://user-images.githubusercontent.com/110479456/219800339-9b6328a9-669f-4c25-bf6f-735c360b00c7.png)
 
+
+## Day 4
 ![GLS labs1](https://user-images.githubusercontent.com/110479456/219817334-ab5adb79-55e0-493b-820d-e83f2e840193.png)
 ![RTL simulation](https://user-images.githubusercontent.com/110479456/219817832-662acfab-34ad-486a-9ccb-5a017b08a3df.png)
 ![RTL sim](https://user-images.githubusercontent.com/110479456/219817992-a52cdba2-ada4-4594-8a1e-4a4e51db645d.png)
@@ -63,7 +66,7 @@ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
 
 ![netlsist synthesized sim](https://user-images.githubusercontent.com/110479456/219818479-ee49a88d-f409-4e2a-aeb8-d26e8dabd20f.png)
 
-![pg-30 opt_clean -purge](https://user-images.githubusercontent.com/110479456/219800339-9b6328a9-669f-4c25-bf6f-735c360b00c7.png)
+
 
 
 
