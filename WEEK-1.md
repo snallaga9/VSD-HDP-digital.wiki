@@ -45,14 +45,17 @@
 
 # Day 1
 ### Labs:
-* path to verilog files
-![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
+* iverilog - simulation tool
+![Screenshot from 2023-02-18 19-10-59](https://user-images.githubusercontent.com/110479456/219883862-3fb7f2d0-fafc-40a4-b9c0-d348d0ab7df9.png)
+![Screenshot from 2023-02-18 19-12-33](https://user-images.githubusercontent.com/110479456/219883921-4957e7c8-58c9-4a7d-a54a-9fd4cea54765.png)
+
 
 ![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
 ![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
 
-
+* yosys - synthesis tool
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
+
 ![pg-14](https://user-images.githubusercontent.com/110479456/219799515-280171bc-0e04-4086-92d9-0f8d4084edd3.png)
 ![pg-15](https://user-images.githubusercontent.com/110479456/219799545-5de3d9ab-112a-472f-b36a-9f61b9aaa895.png)
 ![pg-16](https://user-images.githubusercontent.com/110479456/219799561-2696eea7-d94a-4f6c-99b2-7c1f0ce10c53.png)
