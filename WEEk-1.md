@@ -1,12 +1,57 @@
 ## Day 1 Labs
-![https:github com kunalg123 sky130RTLDesignAndSynthesisWorkshop](https://user-images.githubusercontent.com/110479456/219801855-099b8587-d1cf-46ae-98cc-872d0521e88d.png)
 ### github repo
-https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
+ https://github.com/kunalg123/sky130RTLDesignAndSynthesisWorkshop.git
+![https:github com kunalg123 sky130RTLDesignAndSynthesisWorkshop](https://user-images.githubusercontent.com/110479456/219801855-099b8587-d1cf-46ae-98cc-872d0521e88d.png)
+* copy the gitrepo url & clone it in the directory
+![git clone directory](https://user-images.githubusercontent.com/110479456/219881452-d71ab788-8298-465f-9a2c-bec8a22239d9.png)
+* directory structure after cloning
+![directory structure](https://user-images.githubusercontent.com/110479456/219881576-61f7508f-7f88-4332-a238-060032c54647.png)
 
+## simulator
+### executing steps:
+1.  **iverilog design_file.v testbench_design_file.v**
+// you can also give **iverilog design_file.v testbench_design_file.v -o design_executable** 
+2.  **./a.out**
+//this a.out executable file is generated or ./design_executable if you have specified any
+3. **testbench_design_file.vcd**
+//vcd dump file is generated
+4. **gtkwave testbench_design_file.vcd**
+//waveform viewer will openup with the input & output stimulus.
+
+* expand 
+![Screenshot from 2023-02-18 18-28-05](https://user-images.githubusercontent.com/110479456/219882355-ab1fede3-e02d-4972-a95e-c7c1e9a2368c.png)
+* drag & drop the signals
+![Screenshot from 2023-02-18 18-30-11](https://user-images.githubusercontent.com/110479456/219882435-c6aab7ad-2fb2-401d-9dd2-9107b3a8fe07.png)
+* you can change signals color by right-clicking on the signal and selecting the color options.
+![image](https://user-images.githubusercontent.com/110479456/219882462-c5f26380-63e1-4d27-b5ad-e3145d14048c.png)
+![image](https://user-images.githubusercontent.com/110479456/219882469-28d9f441-c0f3-472e-ad01-3200916972eb.png)
+* to extend the run time simulation, cahnge the $finish dealy from #300 to #500 for example to increase the run time to 500ns
+![Screenshot from 2023-02-18 18-33-48](https://user-images.githubusercontent.com/110479456/219882552-5a9f3b9e-5324-4fcd-82e5-58e31cc300d9.png)
+
+
+### Labs:
+* path to verilog files
 ![Day -1 Lab verilog files path](https://user-images.githubusercontent.com/110479456/219802196-21b7b53d-b24f-4913-8ce5-04daa98b9219.png)
 
 ![pg-11](https://user-images.githubusercontent.com/110479456/219799380-38d7b446-9439-402d-ba42-c36b3745c8d5.png)
 ![pg-12](https://user-images.githubusercontent.com/110479456/219799429-5c060c44-28fa-412a-9078-8fad083bfc85.png)
+
+## synthesis
+### executing steps:
+1. **read_liberty -lib $PATH/*.lib** 
+// in our case read_liberty -lib ../lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+* you are reading the .lib content //all the models
+2. **read_verilog design.v**
+//reading the design or loading the design
+3. **synth -top design_name**
+//give design_name for it to be relevant
+* read the statistics it prints to see the models it loads for the design.
+4. **abc -liberty $PATH/*.lib**
+//technology mapping using ABC
+5. **show design_name**
+//design_name given in the synthesis run step.3 "synth -top design_name"
+
+
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
 ![pg-14](https://user-images.githubusercontent.com/110479456/219799515-280171bc-0e04-4086-92d9-0f8d4084edd3.png)
 ![pg-15](https://user-images.githubusercontent.com/110479456/219799545-5de3d9ab-112a-472f-b36a-9f61b9aaa895.png)
