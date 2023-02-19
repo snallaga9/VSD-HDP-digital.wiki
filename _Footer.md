@@ -1,1 +1,1 @@
-© https://www.vlsisystemdesign.com/
+© https://www.vlsisystemdesign.com
