@@ -155,6 +155,7 @@
 ### Labs
 ![opt labs](https://user-images.githubusercontent.com/110479456/219932425-1929569c-9978-4e97-84f3-56ebf4db7238.png)
 ![Screenshot from 2023-02-19 06-39-38](https://user-images.githubusercontent.com/110479456/219933127-3d1b2565-8447-40e0-bae8-4db33d42d8a7.png)
+![Screenshot from 2023-02-19 07-02-17](https://user-images.githubusercontent.com/110479456/219933902-21e01f82-9796-4cbc-ba20-2801be8cd48b.png)
 
 
 **command for constant propagation and optimization**
