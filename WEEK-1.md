@@ -81,7 +81,27 @@
 ![Screenshot from 2023-02-19 04-57-08](https://user-images.githubusercontent.com/110479456/219923113-8d717f4a-f1e7-420c-a0e3-315476a611da.png)
 
 
+**executing different way:**
 
+![order of execution](https://user-images.githubusercontent.com/110479456/219923228-4d79da31-538b-42a6-856f-84f7c9732de5.png)
+
+* without reading liberty file here I have read_verilog deisgn and performed synthesis, which doesn't matter for synthesis
+
+![no read library synth execution](https://user-images.githubusercontent.com/110479456/219923286-16f03479-ba50-48b2-b96d-f038bf9d2a31.png)
+* statistics 
+
+![print statistics](https://user-images.githubusercontent.com/110479456/219923375-fc4a36e9-998c-4294-84e7-952e0e15514e.png)
+
+
+
+* but it is necessary to read_liberty file before performing technology mapping, otherwise the tool realization is not correct. Tool gets confused to map.
+
+![abc mapping without reading liberty file](https://user-images.githubusercontent.com/110479456/219923329-f8070bf3-845e-4c36-ab37-f1f54954f462.png)
+
+* read liberty file before technology mapping using abc tool and the realization looks:
+   
+![abc results and technology mapped after reading liberty file](https://user-images.githubusercontent.com/110479456/219923441-8d99f14e-f651-434c-828c-3405975dc6a5.png)
+ 
 
 
 
