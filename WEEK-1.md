@@ -179,10 +179,24 @@
 
 
 ## Day 4
+### caveats with Blocking statements:
+ * In the second case only one flop is realized.
+
+![caveats with blocking statements](https://user-images.githubusercontent.com/110479456/219934134-c028c708-87e5-493f-8c84-c18a97d82bd2.png)
+
+* Therefore, always prefer to use non-blocking statements for sequential ckt designs.
+
+
 ![GLS labs1](https://user-images.githubusercontent.com/110479456/219817334-ab5adb79-55e0-493b-820d-e83f2e840193.png)
 ![RTL simulation](https://user-images.githubusercontent.com/110479456/219817832-662acfab-34ad-486a-9ccb-5a017b08a3df.png)
 ![RTL sim](https://user-images.githubusercontent.com/110479456/219817992-a52cdba2-ada4-4594-8a1e-4a4e51db645d.png)
 ![synth for sim](https://user-images.githubusercontent.com/110479456/219818622-a532320c-1fd2-45a7-a63b-c13c3cabf43f.png)
+
+* after writing the netlsit
+
+* we need to simulate it as show in the below image. 
+
+**iverilog $PATH/primitives.v $PATH/sky130_fd_sc_hd.v design_netlist tb_design**
 
 ![netlsist synthesized sim](https://user-images.githubusercontent.com/110479456/219818479-ee49a88d-f409-4e2a-aeb8-d26e8dabd20f.png)
 ![Day 4 Lab](https://user-images.githubusercontent.com/110479456/219819322-36936c51-b814-41a2-b2cf-70272e65fbeb.png)
