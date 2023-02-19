@@ -66,12 +66,24 @@
 ![abc technology mapping](https://user-images.githubusercontent.com/110479456/219922291-bdf0888b-4071-4dd8-8270-375f7e7a6fe0.png)
 ![abc results and technology mapped](https://user-images.githubusercontent.com/110479456/219922340-d7c42d5f-a172-4033-a149-d00c324aa41e.png)
 
+* write the netlist file after running abc technology mapping
 
-![pg-21 write netlist](https://user-images.githubusercontent.com/110479456/219799758-bc2e4f8d-0805-4991-97cb-83f9ac34789c.png)
-![pg-22 non simplified netlist](https://user-images.githubusercontent.com/110479456/219799777-b5c7bcc3-2f0c-4c42-b6b4-b2f654507042.png)
-![pg-23](https://user-images.githubusercontent.com/110479456/219799796-42d06474-f2b7-42c3-9f1d-ab008852c27f.png)
-![pg-24 simplified netlist](https://user-images.githubusercontent.com/110479456/219799815-c6e5f5d0-cd86-47e4-88c6-ea30a8cabb20.png)
-![pg-25 history](https://user-images.githubusercontent.com/110479456/219799830-25c65426-5196-469d-86af-a53acf2019a9.png)
+![writing netlist after abc technology mapping](https://user-images.githubusercontent.com/110479456/219922966-a95da22e-cd1b-4559-b9eb-cf94464fbf12.png)
+
+* this is how the netlist file looks without technology mapping
+
+![writing netlist before technology mapping](https://user-images.githubusercontent.com/110479456/219922996-81e468a7-8cc8-4002-83c4-65caa00228c0.png)
+
+* write_verilog -noattr design_netlist.v // -no_attr switch enabled
+
+![writing netlist with -noattr switch](https://user-images.githubusercontent.com/110479456/219923061-2b371b71-daa0-4017-a2ab-20f4d69e3fa9.png)
+
+![Screenshot from 2023-02-19 04-57-08](https://user-images.githubusercontent.com/110479456/219923113-8d717f4a-f1e7-420c-a0e3-315476a611da.png)
+
+
+
+
+
 
 
 ## Day 2
