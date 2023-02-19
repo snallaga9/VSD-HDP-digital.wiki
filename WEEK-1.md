@@ -178,7 +178,7 @@
 
 
 
-## Day 4
+## Day 4 : GLS [Gate Level Simulation]
 ### caveats with Blocking statements:
  * In the second case only one flop is realized.
 
