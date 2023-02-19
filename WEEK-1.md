@@ -9,12 +9,19 @@
 ## simulator
 ### executing steps:
 1.  **iverilog design_file.v testbench_design_file.v**
+
 // you can also give **iverilog design_file.v testbench_design_file.v -o design_executable** 
+
 2.  **./a.out**
+
 //this a.out executable file is generated or ./design_executable if you have specified any
+
 3. **testbench_design_file.vcd**
+
 //vcd dump file is generated
+
 4. **gtkwave testbench_design_file.vcd**
+
 //waveform viewer will openup with the input & output stimulus.
 
 * expand 
@@ -31,16 +38,27 @@
 ## synthesis
 ### executing steps:
 1. **read_liberty -lib $PATH/*.lib** 
+
 // in our case read_liberty -lib ../lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
 * you are reading the .lib content //all the models
+
 2. **read_verilog design.v**
+
 //reading the design or loading the design
+
 3. **synth -top design_name**
+
 //give design_name for it to be relevant
+
 * read the statistics it prints to see the models it loads for the design.
+
 4. **abc -liberty $PATH/*.lib**
+
 //technology mapping using ABC
+
 5. **show design_name**
+
 //design_name given in the synthesis run step.3 "synth -top design_name"
 
 # Day 1
