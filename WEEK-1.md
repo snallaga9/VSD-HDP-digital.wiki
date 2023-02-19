@@ -198,6 +198,8 @@
 **iverilog $PATH/primitives.v $PATH/sky130_fd_sc_hd.v design_netlist tb_design**
 
 ![netlsist synthesized sim](https://user-images.githubusercontent.com/110479456/219818479-ee49a88d-f409-4e2a-aeb8-d26e8dabd20f.png)
+
+### Labs:
 ![Day 4 Lab](https://user-images.githubusercontent.com/110479456/219819322-36936c51-b814-41a2-b2cf-70272e65fbeb.png)
 
 
