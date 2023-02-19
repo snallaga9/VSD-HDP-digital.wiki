@@ -154,12 +154,27 @@
 ## Day 3
 ### Labs
 ![opt labs](https://user-images.githubusercontent.com/110479456/219932425-1929569c-9978-4e97-84f3-56ebf4db7238.png)
+![Screenshot from 2023-02-19 06-39-38](https://user-images.githubusercontent.com/110479456/219933127-3d1b2565-8447-40e0-bae8-4db33d42d8a7.png)
+
 
 **command for constant propagation and optimization**
 
 //execute this after synthesis step
 
 ![pg-30 opt_clean -purge](https://user-images.githubusercontent.com/110479456/219800339-9b6328a9-669f-4c25-bf6f-735c360b00c7.png)
+
+* read_verilog opt_check
+* synth -top opt_check
+* show opt_check
+![Screenshot from 2023-02-19 06-26-11](https://user-images.githubusercontent.com/110479456/219932692-a68040c9-4513-4d32-b910-6a08dc7196a3.png)
+* before optimization:
+
+![Screenshot from 2023-02-19 06-28-29](https://user-images.githubusercontent.com/110479456/219932770-9ad945de-60d3-4787-8418-ddc789ae6edd.png)
+
+
+
+
+
 
 
 ## Day 4
