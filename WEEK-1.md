@@ -152,6 +152,13 @@
 
 
 ## Day 3
+### Labs
+![opt labs](https://user-images.githubusercontent.com/110479456/219932425-1929569c-9978-4e97-84f3-56ebf4db7238.png)
+
+**command for constant propagation and optimization**
+
+//execute this after synthesis step
+
 ![pg-30 opt_clean -purge](https://user-images.githubusercontent.com/110479456/219800339-9b6328a9-669f-4c25-bf6f-735c360b00c7.png)
 
 
