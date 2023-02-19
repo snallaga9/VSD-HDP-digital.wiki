@@ -1,1 +1,1 @@
-copyright VSD 
+© https://www.vlsisystemdesign.com/
