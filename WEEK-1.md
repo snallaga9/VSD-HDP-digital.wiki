@@ -192,9 +192,8 @@
 ![RTL sim](https://user-images.githubusercontent.com/110479456/219817992-a52cdba2-ada4-4594-8a1e-4a4e51db645d.png)
 ![synth for sim](https://user-images.githubusercontent.com/110479456/219818622-a532320c-1fd2-45a7-a63b-c13c3cabf43f.png)
 
-* after writing the netlsit
-
-* we need to simulate it as show in the below image. 
+* after writing the netlsit,we need to simulate it as show in the below image.
+* Note: same testbench can be used for RTL simulation & synthesis netlist simulation 
 
 **iverilog $PATH/primitives.v $PATH/sky130_fd_sc_hd.v design_netlist tb_design**
 
