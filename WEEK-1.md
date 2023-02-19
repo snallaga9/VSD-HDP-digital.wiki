@@ -53,13 +53,20 @@
 * yosys - synthesis tool
 ![pg-13](https://user-images.githubusercontent.com/110479456/219799495-bfabdd94-e479-4eff-8e7d-1187bc12c31d.png)
 
-![pg-14](https://user-images.githubusercontent.com/110479456/219799515-280171bc-0e04-4086-92d9-0f8d4084edd3.png)
-![pg-15](https://user-images.githubusercontent.com/110479456/219799545-5de3d9ab-112a-472f-b36a-9f61b9aaa895.png)
-![pg-16](https://user-images.githubusercontent.com/110479456/219799561-2696eea7-d94a-4f6c-99b2-7c1f0ce10c53.png)
-![pg-17](https://user-images.githubusercontent.com/110479456/219799577-f094a214-0093-4489-a4d0-b457b903b552.png)
-![pg-18](https://user-images.githubusercontent.com/110479456/219799608-07ac54cc-1df9-4c27-aec3-38a40d42e48f.png)
-![pg-19 history](https://user-images.githubusercontent.com/110479456/219799633-631a866b-9487-4a6f-8bb1-4b2b89614f8e.png)
-![pg-20 show](https://user-images.githubusercontent.com/110479456/219799714-652d398c-ea6a-4045-a04e-5a033f8fc009.png)
+* read the liberty file .lib
+* read the verilog design
+![read_verilog read_liberty](https://user-images.githubusercontent.com/110479456/219922115-b8d7cbd8-c1a2-45b7-b41b-a964cfa576d6.png)
+
+
+* now perform the synthesis on the loaded design
+
+![synthesis](https://user-images.githubusercontent.com/110479456/219922202-b3a5fd8e-262c-4815-bba5-7bb5c5b46f96.png)
+![statistics and realized good_mux after synthesis](https://user-images.githubusercontent.com/110479456/219922241-f3381e5b-947b-4f3c-bf32-94b2a0b9d8b9.png)
+* show design_name given in synthesis run will display realized logic.
+![abc technology mapping](https://user-images.githubusercontent.com/110479456/219922291-bdf0888b-4071-4dd8-8270-375f7e7a6fe0.png)
+![abc results and technology mapped](https://user-images.githubusercontent.com/110479456/219922340-d7c42d5f-a172-4033-a149-d00c324aa41e.png)
+
+
 ![pg-21 write netlist](https://user-images.githubusercontent.com/110479456/219799758-bc2e4f8d-0805-4991-97cb-83f9ac34789c.png)
 ![pg-22 non simplified netlist](https://user-images.githubusercontent.com/110479456/219799777-b5c7bcc3-2f0c-4c42-b6b4-b2f654507042.png)
 ![pg-23](https://user-images.githubusercontent.com/110479456/219799796-42d06474-f2b7-42c3-9f1d-ab008852c27f.png)
