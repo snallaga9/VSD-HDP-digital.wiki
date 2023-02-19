@@ -129,6 +129,11 @@
 ![Screenshot from 2023-02-17 22-57-41](https://user-images.githubusercontent.com/110479456/219812911-fbf20618-2888-4e21-adad-38550896003c.png)
 ![show after flattening](https://user-images.githubusercontent.com/110479456/219813231-fa5ad274-f699-430f-8107-cc9607ba8cab.png)
 ![synth hier](https://user-images.githubusercontent.com/110479456/219814008-ed089127-aa35-44aa-b2bc-d0f38072ea68.png)
+
+* you can notice in the statistics that submodule1 is AND gate logic & submodule2 is OR gate logic
+
+
+### syntheisizing the submodules:
 ![synth submodule 1](https://user-images.githubusercontent.com/110479456/219814098-7a92a660-29de-45cc-b015-abc879f521e8.png)
 ![show submodule1](https://user-images.githubusercontent.com/110479456/219814314-2eca38b9-3001-4fcf-b2e2-c43da9a13265.png)
 ![synth submodule2](https://user-images.githubusercontent.com/110479456/219814474-7d778553-5419-4831-a3a1-d0ce7b88322c.png)
