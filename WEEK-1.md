@@ -235,4 +235,4 @@
 
 ![Screenshot from 2023-02-20 02-52-09](https://user-images.githubusercontent.com/110479456/219998646-8ae8a859-86a5-4242-9e38-7c6501558cb8.png)
 
-
+### * [yosys D-Latch mapping fix]( https://github.com/YosysHQ/yosys/issues/1221)
