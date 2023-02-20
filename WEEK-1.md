@@ -224,7 +224,12 @@
 ## Day 5
 ![Day 5 Labs](https://user-images.githubusercontent.com/110479456/219819226-d34e9353-5ac0-4899-8b40-298fbaf58319.png)
 
+![incomp_if v](https://user-images.githubusercontent.com/110479456/219995414-9361ce4b-1f12-48f5-ba8b-8e5d1fb67342.png)
+![Screenshot from 2023-02-20 02-28-13](https://user-images.githubusercontent.com/110479456/219995731-b601cd32-55db-4e91-a37a-36b71bce87a2.png)
 
+![Screenshot from 2023-02-20 02-30-43](https://user-images.githubusercontent.com/110479456/219996051-a2eb547d-f249-4763-b330-9a6627976e3a.png)
+![Screenshot from 2023-02-20 02-31-23](https://user-images.githubusercontent.com/110479456/219996129-c974f58f-65bf-44fb-9045-2a406f8c1802.png)
+* **D-latch is inferred.Though running abc technology mapping, it is not linked to any library model.**
 
 
 
