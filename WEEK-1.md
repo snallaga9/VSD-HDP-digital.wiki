@@ -260,5 +260,5 @@
 
 ![image](https://user-images.githubusercontent.com/110479456/220113007-0efaf0e8-4d1d-43f9-99a9-16efac4da379.png)
 
-
+## NOTE: The D-Latch inferred above is not from the .lib . It is the one we defined and mapped through **_techmap -map test_map.v_**
 
