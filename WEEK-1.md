@@ -236,3 +236,29 @@
 ![Screenshot from 2023-02-20 02-52-09](https://user-images.githubusercontent.com/110479456/219998646-8ae8a859-86a5-4242-9e38-7c6501558cb8.png)
 
 ### * [yosys D-Latch mapping fix]( https://github.com/YosysHQ/yosys/issues/1221)
+
+
+* There is a mistake made in the mapping verilog file 
+
+![Screenshot from 2023-02-20 12-47-53](https://user-images.githubusercontent.com/110479456/220112574-2f8ed5af-cc1f-43cf-99a9-6211ce77742c.png)
+
+![image](https://user-images.githubusercontent.com/110479456/220112453-ee2e187c-767e-4c2b-a5ac-fa19fcf4af55.png)
+
+![image](https://user-images.githubusercontent.com/110479456/220112359-6331bf3a-7c35-4a6f-8624-797cdb07313d.png)
+ 
+![image](https://user-images.githubusercontent.com/110479456/220112278-6ebf005d-7909-4133-873c-6fc1578b46bb.png)
+
+
+*  Corrected here:
+
+![image](https://user-images.githubusercontent.com/110479456/220112890-56bb80c0-54b8-4cf1-8a99-f34754bac5f6.png)
+
+
+![image](https://user-images.githubusercontent.com/110479456/220112829-46937bf1-dc2e-49c0-abfd-926ac0f2d0ee.png)
+
+![image](https://user-images.githubusercontent.com/110479456/220112970-e94ac74e-b480-45a5-b8cf-af575ebf7afb.png)
+
+![image](https://user-images.githubusercontent.com/110479456/220113007-0efaf0e8-4d1d-43f9-99a9-16efac4da379.png)
+
+
+
