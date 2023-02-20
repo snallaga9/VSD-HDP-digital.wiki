@@ -231,5 +231,8 @@
 ![Screenshot from 2023-02-20 02-31-23](https://user-images.githubusercontent.com/110479456/219996129-c974f58f-65bf-44fb-9045-2a406f8c1802.png)
 * **D-latch is inferred.Though running abc technology mapping, it is not linked to any library model.**
 
+* why is it not able to map from the library?
+
+![Screenshot from 2023-02-20 02-52-09](https://user-images.githubusercontent.com/110479456/219998646-8ae8a859-86a5-4242-9e38-7c6501558cb8.png)
 
 
