@@ -8,3 +8,5 @@
 * https://antmicro-skywater-pdk-docs.readthedocs.io/en/test-submodules-in-rtd/contents/libraries/sky130_fd_sc_hd/cells/dlxtp/README.html
 
 * https://github.com/The-OpenROAD-Project/OpenLane/issues/518
+
+* https://github.com/watz0n/vsd-hdp/blob/main/project.md
