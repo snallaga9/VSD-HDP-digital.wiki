@@ -14,3 +14,5 @@
 * https://github.com/EECS150/asic_labs_fa21
 
 * http://www.sunburst-design.com/papers/
+
+* https://verilogguide.readthedocs.io/en/latest/verilog/datatype.html
