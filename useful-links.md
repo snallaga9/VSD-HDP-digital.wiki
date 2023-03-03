@@ -10,3 +10,5 @@
 * https://github.com/The-OpenROAD-Project/OpenLane/issues/518
 
 * https://github.com/watz0n/vsd-hdp/blob/main/project.md
+
+* https://github.com/EECS150/asic_labs_fa21
