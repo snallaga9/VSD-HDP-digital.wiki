@@ -2,6 +2,10 @@
 
 [github repo: radix-2 4-bit Booth's multiplier](https://github.com/YASHWANT98/iiitb_r2_4bit_bm)
 
+* **DUNIT_DELAY=#1** delay is the unit output delayed by 1 time_unit(ps in our case which is marked in the waveform) 
+![Screenshot from 2023-03-04 23-35-39](https://user-images.githubusercontent.com/110479456/222933519-b5c48ef8-bcc3-4434-9eae-bb9d661fd74e.png)
+
+
 
 
 # GLS vs RTL simulation issue 
