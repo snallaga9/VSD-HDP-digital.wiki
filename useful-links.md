@@ -18,3 +18,5 @@
 * http://www.sunburst-design.com/papers/
 
 * https://verilogguide.readthedocs.io/en/latest/verilog/datatype.html
+
+* https://efabless.com/open_shuttle_program   //TAPEOUT efabless
