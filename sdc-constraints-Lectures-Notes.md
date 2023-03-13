@@ -49,3 +49,7 @@
 
 ![image](https://user-images.githubusercontent.com/110479456/224842083-96b81ba6-f246-454a-b347-9bd3f35c3156.png)
 
+*should we go for max delay or virtual clock??
+![image](https://user-images.githubusercontent.com/110479456/224844749-df8c98a7-9b4b-4d5b-8d06-7c8798e6fdbb.png)
+
+
