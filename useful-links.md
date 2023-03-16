@@ -20,3 +20,5 @@
 * https://verilogguide.readthedocs.io/en/latest/verilog/datatype.html
 
 * https://efabless.com/open_shuttle_program   //TAPEOUT efabless
+
+* https://github.com/The-OpenROAD-Project/OpenSTA/blob/master/doc/StaApi.txt   //opensta
