@@ -24,3 +24,6 @@
 * https://efabless.com/open_shuttle_program   //TAPEOUT efabless
 
 * https://github.com/The-OpenROAD-Project/OpenSTA/blob/master/doc/StaApi.txt   //opensta
+
+* https://www.vlsisystemdesign.com/probable-errors-while-installing-vsdflow-and-its-solutions/
+
