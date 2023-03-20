@@ -17,7 +17,7 @@
 
 * http://www.sunburst-design.com/papers/
 
-*https://github.com/The-OpenROAD-Project/OpenSTA/blob/master/doc/OpenSTA.pdf 
+* https://github.com/The-OpenROAD-Project/OpenSTA/blob/master/doc/OpenSTA.pdf 
 
 * https://verilogguide.readthedocs.io/en/latest/verilog/datatype.html
 
