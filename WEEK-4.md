@@ -12,3 +12,5 @@
 ![all_inputs all_outputs](https://user-images.githubusercontent.com/110479456/228269056-dcb28a89-ac54-4072-9212-0c570be2ecc2.png)
 
 ![puts all_registers](https://user-images.githubusercontent.com/110479456/228269574-d20d9c6b-bc22-4c53-9310-2a92f00f2073.png)
+
+![get cells](https://user-images.githubusercontent.com/110479456/228270772-a0c1828e-1aa4-428a-967d-490a5953c678.png)
