@@ -1,5 +1,6 @@
 # SDC constraints
 ![image](https://user-images.githubusercontent.com/110479456/228330041-c2f40dc9-a817-4626-bf3d-a2f8b92e64b5.png)
+* check the names in netlist file
 
 ![min Path report](https://user-images.githubusercontent.com/110479456/228265454-fb1726c6-9ad0-4740-b384-a34f58e3c21f.png)
 
