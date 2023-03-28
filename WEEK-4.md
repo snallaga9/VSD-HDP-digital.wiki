@@ -10,3 +10,5 @@
 ![report_power](https://user-images.githubusercontent.com/110479456/228267623-ad793cd8-8694-4780-b776-bc2a900c44d0.png)
 
 ![all_inputs all_outputs](https://user-images.githubusercontent.com/110479456/228269056-dcb28a89-ac54-4072-9212-0c570be2ecc2.png)
+
+![puts all_registers](https://user-images.githubusercontent.com/110479456/228269574-d20d9c6b-bc22-4c53-9310-2a92f00f2073.png)
