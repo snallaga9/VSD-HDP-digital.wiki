@@ -1,0 +1,1 @@
+* https://github.com/google/skywater-pdk/issues/416 //fetching lib cell name
